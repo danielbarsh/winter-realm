@@ -14,7 +14,7 @@
         var last = 0;
         document.addEventListener('touchend', function (e) {
           var now = Date.now();
-          if (now - last < 350 && !(e.target.closest && e.target.closest('input,textarea,select'))) e.preventDefault();
+          if (now - last < 350 && !(e.target.closest && e.target.closest('button,a,input,textarea,select,.screen'))) e.preventDefault();
           last = now;
         }, { passive: false });
         ['gesturestart', 'gesturechange', 'gestureend'].forEach(function (t) {
@@ -27,6 +27,7 @@
   </head>
   <body>
     <canvas id="world"></canvas>
-    <div id="ui"></div>
+    <div id="ui"></div>
+
   </body>
 </html>
