@@ -1,0 +1,1 @@
+var e=new URL(`clearCamp.torvald-DpjOsDlT.ogg`,import.meta.url).href;export{e as default};

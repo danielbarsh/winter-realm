@@ -1,0 +1,1 @@
+var e=new URL(`talk.brew.torvald-BplONDpo.ogg`,import.meta.url).href;export{e as default};

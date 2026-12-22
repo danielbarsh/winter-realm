@@ -1,0 +1,1 @@
+var e=new URL(`talk.weather.blizzard.ask-DWxKKS4Z.ogg`,import.meta.url).href;export{e as default};

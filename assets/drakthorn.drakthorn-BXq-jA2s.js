@@ -1,0 +1,1 @@
+var e=new URL(`drakthorn.drakthorn-pPp_rW8A.ogg`,import.meta.url).href;export{e as default};

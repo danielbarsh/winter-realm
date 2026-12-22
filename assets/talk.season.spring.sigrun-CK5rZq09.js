@@ -1,0 +1,1 @@
+var e=new URL(`talk.season.spring.sigrun-DJmupbte.ogg`,import.meta.url).href;export{e as default};

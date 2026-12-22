@@ -1,0 +1,1 @@
+var e=new URL(`talk.weather.fog.sigrun-DSGTMgd4.ogg`,import.meta.url).href;export{e as default};

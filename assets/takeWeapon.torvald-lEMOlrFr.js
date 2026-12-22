@@ -1,0 +1,1 @@
+var e=new URL(`takeWeapon.torvald-BKzGBqUd.ogg`,import.meta.url).href;export{e as default};

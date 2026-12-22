@@ -1,0 +1,1 @@
+var e=new URL(`talk.weather.rain.ask-VicuX-jD.ogg`,import.meta.url).href;export{e as default};
