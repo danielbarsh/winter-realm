@@ -1,0 +1,1 @@
+var e=new URL(`intro4.narrator-v-95SMt9.ogg`,import.meta.url).href;export{e as default};
