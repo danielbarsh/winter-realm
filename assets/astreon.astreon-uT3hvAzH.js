@@ -1,0 +1,1 @@
+var e=new URL(`astreon.astreon-CygxoX2S.ogg`,import.meta.url).href;export{e as default};

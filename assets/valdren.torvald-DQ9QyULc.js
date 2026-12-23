@@ -1,0 +1,1 @@
+var e=new URL(`valdren.torvald-BzjveILX.ogg`,import.meta.url).href;export{e as default};
