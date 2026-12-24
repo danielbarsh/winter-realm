@@ -1,0 +1,1 @@
+var e=new URL(`talk.torvald.2.hakon-Tf8K4-s4.ogg`,import.meta.url).href;export{e as default};

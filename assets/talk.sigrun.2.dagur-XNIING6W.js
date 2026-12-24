@@ -1,0 +1,1 @@
+var e=new URL(`talk.sigrun.2.dagur-BWehF-db.ogg`,import.meta.url).href;export{e as default};

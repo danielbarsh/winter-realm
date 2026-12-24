@@ -1,0 +1,1 @@
+var e=new URL(`talk.eira.3.liv-CXBA_DuV.ogg`,import.meta.url).href;export{e as default};

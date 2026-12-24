@@ -1,0 +1,1 @@
+var e=new URL(`talk.trust.3.dagur-D4qVllNL.ogg`,import.meta.url).href;export{e as default};

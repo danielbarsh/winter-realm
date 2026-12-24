@@ -1,0 +1,1 @@
+var e=new URL(`guard.6-COYxQLBN.ogg`,import.meta.url).href;export{e as default};

@@ -1,0 +1,1 @@
+var e=new URL(`talk.ragna.2.liv-Dz_CjUNe.ogg`,import.meta.url).href;export{e as default};

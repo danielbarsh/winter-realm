@@ -1,0 +1,1 @@
+var e=new URL(`talk.weather.rain.dagur-CeT21463.ogg`,import.meta.url).href;export{e as default};

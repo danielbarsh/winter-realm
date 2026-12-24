@@ -1,0 +1,1 @@
+var e=new URL(`talk.road.hakon-BH30uw24.ogg`,import.meta.url).href;export{e as default};

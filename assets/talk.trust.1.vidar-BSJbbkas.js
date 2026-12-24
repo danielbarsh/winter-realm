@@ -1,0 +1,1 @@
+var e=new URL(`talk.trust.1.vidar-Ck7Xr3lW.ogg`,import.meta.url).href;export{e as default};

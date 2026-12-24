@@ -1,0 +1,1 @@
+var e=new URL(`talk.torvald.1.dagur-Cr61Jf-8.ogg`,import.meta.url).href;export{e as default};

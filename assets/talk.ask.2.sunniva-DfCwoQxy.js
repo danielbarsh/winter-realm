@@ -1,0 +1,1 @@
+var e=new URL(`talk.ask.2.sunniva-BrIqdeg8.ogg`,import.meta.url).href;export{e as default};

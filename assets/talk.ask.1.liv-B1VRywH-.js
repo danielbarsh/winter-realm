@@ -1,0 +1,1 @@
+var e=new URL(`talk.ask.1.liv-Dgparlm_.ogg`,import.meta.url).href;export{e as default};
