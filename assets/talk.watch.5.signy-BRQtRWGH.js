@@ -1,0 +1,1 @@
+var e=new URL(`talk.watch.5.signy-DpNkyAGN.ogg`,import.meta.url).href;export{e as default};

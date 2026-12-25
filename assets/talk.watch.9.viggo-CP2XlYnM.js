@@ -1,0 +1,1 @@
+var e=new URL(`talk.watch.9.viggo-DxANhxc7.ogg`,import.meta.url).href;export{e as default};

@@ -1,0 +1,1 @@
+var e=new URL(`talk.astrid.2.astrid-DuxEVuxA.ogg`,import.meta.url).href;export{e as default};

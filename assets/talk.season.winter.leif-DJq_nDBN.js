@@ -1,0 +1,1 @@
+var e=new URL(`talk.season.winter.leif-BK_TQ_eZ.ogg`,import.meta.url).href;export{e as default};

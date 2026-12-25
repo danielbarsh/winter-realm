@@ -1,0 +1,1 @@
+var e=new URL(`talk.weather.fog.astrid-C_Y2CYEN.ogg`,import.meta.url).href;export{e as default};

@@ -1,0 +1,1 @@
+var e=new URL(`talk.weather.snow.solveig-DAnO-GkP.ogg`,import.meta.url).href;export{e as default};

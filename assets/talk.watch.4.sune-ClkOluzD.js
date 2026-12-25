@@ -1,0 +1,1 @@
+var e=new URL(`talk.watch.4.sune-DLwxDb_k.ogg`,import.meta.url).href;export{e as default};

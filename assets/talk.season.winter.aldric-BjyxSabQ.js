@@ -1,0 +1,1 @@
+var e=new URL(`talk.season.winter.aldric-coghcM9F.ogg`,import.meta.url).href;export{e as default};

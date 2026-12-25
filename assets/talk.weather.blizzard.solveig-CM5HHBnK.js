@@ -1,0 +1,1 @@
+var e=new URL(`talk.weather.blizzard.solveig-BHlID__n.ogg`,import.meta.url).href;export{e as default};

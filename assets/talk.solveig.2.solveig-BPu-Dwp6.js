@@ -1,0 +1,1 @@
+var e=new URL(`talk.solveig.2.solveig-C2tE7TNq.ogg`,import.meta.url).href;export{e as default};
