@@ -1,0 +1,1 @@
+var e=new URL(`warmHands_broken.narrator-C_b_DNyP.ogg`,import.meta.url).href;export{e as default};

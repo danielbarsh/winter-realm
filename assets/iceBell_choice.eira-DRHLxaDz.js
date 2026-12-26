@@ -1,0 +1,1 @@
+var e=new URL(`iceBell_choice.eira-XWL7J_gA.ogg`,import.meta.url).href;export{e as default};

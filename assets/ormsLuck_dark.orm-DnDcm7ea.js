@@ -1,0 +1,1 @@
+var e=new URL(`ormsLuck_dark.orm-B-lvc-0e.ogg`,import.meta.url).href;export{e as default};

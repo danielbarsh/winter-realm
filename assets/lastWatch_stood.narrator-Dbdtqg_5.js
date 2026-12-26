@@ -1,0 +1,1 @@
+var e=new URL(`lastWatch_stood.narrator-DXDcwBvk.ogg`,import.meta.url).href;export{e as default};

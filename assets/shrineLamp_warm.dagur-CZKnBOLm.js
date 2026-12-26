@@ -1,0 +1,1 @@
+var e=new URL(`shrineLamp_warm.dagur-D2PSNN0Q.ogg`,import.meta.url).href;export{e as default};

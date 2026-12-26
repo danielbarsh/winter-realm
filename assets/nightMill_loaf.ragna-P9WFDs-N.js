@@ -1,0 +1,1 @@
+var e=new URL(`nightMill_loaf.ragna-C3WKWJzg.ogg`,import.meta.url).href;export{e as default};

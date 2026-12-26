@@ -1,0 +1,1 @@
+var e=new URL(`warmHands_offer.eira-UECSKHyk.ogg`,import.meta.url).href;export{e as default};

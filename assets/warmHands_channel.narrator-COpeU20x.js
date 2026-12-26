@@ -1,0 +1,1 @@
+var e=new URL(`warmHands_channel.narrator-BtvJy0Dy.ogg`,import.meta.url).href;export{e as default};

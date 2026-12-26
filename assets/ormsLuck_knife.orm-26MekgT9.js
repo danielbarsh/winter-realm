@@ -1,0 +1,1 @@
+var e=new URL(`ormsLuck_knife.orm-qltk_7zC.ogg`,import.meta.url).href;export{e as default};

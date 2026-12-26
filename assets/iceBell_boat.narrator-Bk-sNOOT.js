@@ -1,0 +1,1 @@
+var e=new URL(`iceBell_boat.narrator-BpAGWwFo.ogg`,import.meta.url).href;export{e as default};

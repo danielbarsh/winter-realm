@@ -1,0 +1,1 @@
+var e=new URL(`nightMill_sacks.narrator-BZl6hqbo.ogg`,import.meta.url).href;export{e as default};

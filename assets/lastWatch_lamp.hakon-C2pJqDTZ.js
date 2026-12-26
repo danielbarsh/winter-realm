@@ -1,0 +1,1 @@
+var e=new URL(`lastWatch_lamp.hakon-Tfue6P6R.ogg`,import.meta.url).href;export{e as default};

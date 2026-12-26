@@ -1,0 +1,1 @@
+var e=new URL(`nightMill_listen.ragna-DMb6npH1.ogg`,import.meta.url).href;export{e as default};

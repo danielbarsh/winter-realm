@@ -1,0 +1,1 @@
+var e=new URL(`iceBell_choice.narrator-BH8PvWdl.ogg`,import.meta.url).href;export{e as default};

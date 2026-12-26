@@ -1,0 +1,1 @@
+var e=new URL(`lastWatch_hearth.narrator-DwA9PuKV.ogg`,import.meta.url).href;export{e as default};

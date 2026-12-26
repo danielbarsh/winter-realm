@@ -1,0 +1,1 @@
+var e=new URL(`ormsLuck_dark.narrator-CCWWxvRx.ogg`,import.meta.url).href;export{e as default};

@@ -1,0 +1,1 @@
+var e=new URL(`iceNames_who.narrator-BEaQi4vG.ogg`,import.meta.url).href;export{e as default};

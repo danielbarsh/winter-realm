@@ -1,0 +1,1 @@
+var e=new URL(`ormsLuck_choice.narrator-WNUizuba.ogg`,import.meta.url).href;export{e as default};

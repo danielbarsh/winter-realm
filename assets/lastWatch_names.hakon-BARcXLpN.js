@@ -1,0 +1,1 @@
+var e=new URL(`lastWatch_names.hakon-CQfltmrO.ogg`,import.meta.url).href;export{e as default};

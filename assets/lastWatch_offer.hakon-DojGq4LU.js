@@ -1,0 +1,1 @@
+var e=new URL(`lastWatch_offer.hakon-CVTv9jt3.ogg`,import.meta.url).href;export{e as default};

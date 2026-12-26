@@ -1,0 +1,1 @@
+var e=new URL(`answeringStone_second.vigdis-BYyq8jd2.ogg`,import.meta.url).href;export{e as default};

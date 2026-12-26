@@ -1,0 +1,1 @@
+var e=new URL(`answeringStone_left.vigdis-DGAu0Zfi.ogg`,import.meta.url).href;export{e as default};

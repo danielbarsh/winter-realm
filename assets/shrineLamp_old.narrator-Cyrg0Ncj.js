@@ -1,0 +1,1 @@
+var e=new URL(`shrineLamp_old.narrator-BCuGzgh9.ogg`,import.meta.url).href;export{e as default};

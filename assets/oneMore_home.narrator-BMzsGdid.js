@@ -1,0 +1,1 @@
+var e=new URL(`oneMore_home.narrator-Ml2jpnio.ogg`,import.meta.url).href;export{e as default};

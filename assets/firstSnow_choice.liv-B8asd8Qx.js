@@ -1,0 +1,1 @@
+var e=new URL(`firstSnow_choice.liv-CqW7W6GM.ogg`,import.meta.url).href;export{e as default};

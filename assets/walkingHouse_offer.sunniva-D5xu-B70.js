@@ -1,0 +1,1 @@
+var e=new URL(`walkingHouse_offer.sunniva-zZ-gRfh8.ogg`,import.meta.url).href;export{e as default};

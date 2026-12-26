@@ -1,0 +1,1 @@
+var e=new URL(`iceNames_eyvind.narrator-cb8a_7ak.ogg`,import.meta.url).href;export{e as default};

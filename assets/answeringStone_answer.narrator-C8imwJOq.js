@@ -1,0 +1,1 @@
+var e=new URL(`answeringStone_answer.narrator-BseUoFis.ogg`,import.meta.url).href;export{e as default};
