@@ -1,0 +1,1 @@
+var e=new URL(`huntersHorn_go.bjorn-ihw5uC7D.ogg`,import.meta.url).href;export{e as default};
