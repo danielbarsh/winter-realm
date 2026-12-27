@@ -1,0 +1,1 @@
+var e=new URL(`fallenCaptain_lord.torvald-Bm3iG5pX.ogg`,import.meta.url).href;export{e as default};
