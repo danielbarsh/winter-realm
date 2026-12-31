@@ -1,0 +1,1 @@
+var e=new URL(`talk.weather.snow.liv-Cp_DvDLh.ogg`,import.meta.url).href;export{e as default};

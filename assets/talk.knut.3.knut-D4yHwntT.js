@@ -1,0 +1,1 @@
+var e=new URL(`talk.knut.3.knut-Dv_pa6dk.ogg`,import.meta.url).href;export{e as default};

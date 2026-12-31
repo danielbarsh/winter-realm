@@ -1,0 +1,1 @@
+var e=new URL(`talk.sindri.1.sindri-CYP_Cuf_.ogg`,import.meta.url).href;export{e as default};

@@ -1,0 +1,1 @@
+var e=new URL(`talk.alfdis.2.alfdis-CNRkilKp.ogg`,import.meta.url).href;export{e as default};

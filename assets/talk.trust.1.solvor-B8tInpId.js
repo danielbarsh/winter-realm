@@ -1,0 +1,1 @@
+var e=new URL(`talk.trust.1.solvor-DNk72PSv.ogg`,import.meta.url).href;export{e as default};

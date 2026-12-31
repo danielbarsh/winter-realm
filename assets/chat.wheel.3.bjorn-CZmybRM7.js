@@ -1,0 +1,1 @@
+var e=new URL(`chat.wheel.3.bjorn-B8f5zYul.ogg`,import.meta.url).href;export{e as default};

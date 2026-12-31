@@ -1,0 +1,1 @@
+var e=new URL(`talk.bard.longbreath.bard-CkOftz4G.ogg`,import.meta.url).href;export{e as default};

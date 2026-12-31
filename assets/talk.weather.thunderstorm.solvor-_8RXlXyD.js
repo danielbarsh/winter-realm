@@ -1,0 +1,1 @@
+var e=new URL(`talk.weather.thunderstorm.solvor-BXH-XQMk.ogg`,import.meta.url).href;export{e as default};

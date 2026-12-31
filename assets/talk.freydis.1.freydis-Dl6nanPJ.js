@@ -1,0 +1,1 @@
+var e=new URL(`talk.freydis.1.freydis-CIvk_RSF.ogg`,import.meta.url).href;export{e as default};

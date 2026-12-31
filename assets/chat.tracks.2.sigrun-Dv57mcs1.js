@@ -1,0 +1,1 @@
+var e=new URL(`chat.tracks.2.sigrun-OeATOWpo.ogg`,import.meta.url).href;export{e as default};

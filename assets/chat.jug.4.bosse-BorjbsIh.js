@@ -1,0 +1,1 @@
+var e=new URL(`chat.jug.4.bosse-fHJgOAcJ.ogg`,import.meta.url).href;export{e as default};

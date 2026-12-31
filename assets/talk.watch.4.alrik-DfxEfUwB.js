@@ -1,0 +1,1 @@
+var e=new URL(`talk.watch.4.alrik-CxpavDxr.ogg`,import.meta.url).href;export{e as default};

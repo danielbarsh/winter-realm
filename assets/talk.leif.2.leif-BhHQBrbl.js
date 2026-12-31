@@ -1,0 +1,1 @@
+var e=new URL(`talk.leif.2.leif-D65J6x0x.ogg`,import.meta.url).href;export{e as default};

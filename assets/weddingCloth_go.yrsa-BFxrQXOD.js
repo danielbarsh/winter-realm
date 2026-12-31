@@ -1,0 +1,1 @@
+var e=new URL(`weddingCloth_go.yrsa-CnimGSeo.ogg`,import.meta.url).href;export{e as default};

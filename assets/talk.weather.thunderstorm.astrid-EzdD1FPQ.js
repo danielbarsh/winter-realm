@@ -1,1 +1,0 @@
-var e=new URL(`talk.weather.thunderstorm.astrid-e2l_DiHe.ogg`,import.meta.url).href;export{e as default};

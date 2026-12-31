@@ -1,0 +1,1 @@
+var e=new URL(`fallenCaptain_offer.torvald-Begrs-S4.ogg`,import.meta.url).href;export{e as default};

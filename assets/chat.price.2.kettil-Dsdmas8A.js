@@ -1,0 +1,1 @@
+var e=new URL(`chat.price.2.kettil-K6MT-Nfu.ogg`,import.meta.url).href;export{e as default};

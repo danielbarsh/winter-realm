@@ -1,0 +1,1 @@
+var e=new URL(`chat.northIce.2.mikkel-D3AkU3eO.ogg`,import.meta.url).href;export{e as default};

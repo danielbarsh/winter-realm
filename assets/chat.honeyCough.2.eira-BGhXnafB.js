@@ -1,0 +1,1 @@
+var e=new URL(`chat.honeyCough.2.eira-DCQJRfK9.ogg`,import.meta.url).href;export{e as default};

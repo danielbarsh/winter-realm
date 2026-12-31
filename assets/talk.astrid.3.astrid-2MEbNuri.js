@@ -1,1 +1,0 @@
-var e=new URL(`talk.astrid.3.astrid-CSV-8VH8.ogg`,import.meta.url).href;export{e as default};

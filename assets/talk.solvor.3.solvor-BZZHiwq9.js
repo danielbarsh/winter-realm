@@ -1,0 +1,1 @@
+var e=new URL(`talk.solvor.3.solvor-DuWsdXBz.ogg`,import.meta.url).href;export{e as default};

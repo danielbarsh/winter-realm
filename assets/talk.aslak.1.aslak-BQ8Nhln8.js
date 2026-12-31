@@ -1,0 +1,1 @@
+var e=new URL(`talk.aslak.1.aslak-SphpHJw4.ogg`,import.meta.url).href;export{e as default};

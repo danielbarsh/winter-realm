@@ -1,0 +1,1 @@
+var e=new URL(`talk.nils.2.nils-DgqQUVgW.ogg`,import.meta.url).href;export{e as default};

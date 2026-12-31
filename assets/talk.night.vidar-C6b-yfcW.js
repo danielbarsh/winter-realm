@@ -1,1 +1,0 @@
-var e=new URL(`talk.night.vidar-DdIhpJTL.ogg`,import.meta.url).href;export{e as default};

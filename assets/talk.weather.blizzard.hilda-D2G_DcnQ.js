@@ -1,1 +1,0 @@
-var e=new URL(`talk.weather.blizzard.hilda-Dp-D_Wbf.ogg`,import.meta.url).href;export{e as default};

@@ -1,0 +1,1 @@
+var e=new URL(`chat.snores.2.vigdis-Cel9l9rG.ogg`,import.meta.url).href;export{e as default};

@@ -1,0 +1,1 @@
+var e=new URL(`talk.gellir.2.gellir-B212hk5t.ogg`,import.meta.url).href;export{e as default};

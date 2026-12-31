@@ -1,1 +1,0 @@
-var e=new URL(`oneMore_seat.gunna-CO3X6k-j.ogg`,import.meta.url).href;export{e as default};

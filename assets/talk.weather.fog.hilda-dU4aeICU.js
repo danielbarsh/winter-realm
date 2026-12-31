@@ -1,1 +1,0 @@
-var e=new URL(`talk.weather.fog.hilda-B04GZS9p.ogg`,import.meta.url).href;export{e as default};

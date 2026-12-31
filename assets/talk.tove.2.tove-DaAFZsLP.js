@@ -1,0 +1,1 @@
+var e=new URL(`talk.tove.2.tove-S5fBs2eF.ogg`,import.meta.url).href;export{e as default};

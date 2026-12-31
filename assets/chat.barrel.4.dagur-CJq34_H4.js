@@ -1,0 +1,1 @@
+var e=new URL(`chat.barrel.4.dagur-BsiCpv7c.ogg`,import.meta.url).href;export{e as default};

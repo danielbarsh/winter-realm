@@ -1,0 +1,1 @@
+var e=new URL(`talk.bergthor.2.bergthor-Dvmusp_P.ogg`,import.meta.url).href;export{e as default};

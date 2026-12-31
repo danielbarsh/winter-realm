@@ -1,0 +1,1 @@
+var e=new URL(`chat.barrel.5.hakon-SKH7IQtq.ogg`,import.meta.url).href;export{e as default};

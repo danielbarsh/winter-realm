@@ -1,0 +1,1 @@
+var e=new URL(`kingsRed_old.aldric-lxqNeSe4.ogg`,import.meta.url).href;export{e as default};

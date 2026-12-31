@@ -1,1 +1,0 @@
-var e=new URL(`iceNames_offer.finn-CESavMc8.ogg`,import.meta.url).href;export{e as default};

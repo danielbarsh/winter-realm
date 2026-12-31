@@ -1,0 +1,1 @@
+var e=new URL(`talk.watch.7.inga-CumL3Dub.ogg`,import.meta.url).href;export{e as default};

@@ -1,0 +1,1 @@
+var e=new URL(`talk.weather.fog.hreidar-B-_pEITB.ogg`,import.meta.url).href;export{e as default};

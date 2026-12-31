@@ -1,0 +1,1 @@
+var e=new URL(`talk.gudrun.2.gudrun-CHJDQPgm.ogg`,import.meta.url).href;export{e as default};

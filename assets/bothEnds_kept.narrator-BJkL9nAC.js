@@ -1,0 +1,1 @@
+var e=new URL(`bothEnds_kept.narrator-D5lo1vXI.ogg`,import.meta.url).href;export{e as default};

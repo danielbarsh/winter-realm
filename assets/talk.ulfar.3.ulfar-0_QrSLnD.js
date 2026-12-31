@@ -1,0 +1,1 @@
+var e=new URL(`talk.ulfar.3.ulfar-BTS3Ie5A.ogg`,import.meta.url).href;export{e as default};

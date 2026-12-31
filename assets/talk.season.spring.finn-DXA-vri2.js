@@ -1,0 +1,1 @@
+var e=new URL(`talk.season.spring.finn-BxfXb53i.ogg`,import.meta.url).href;export{e as default};

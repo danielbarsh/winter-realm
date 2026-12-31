@@ -1,1 +1,0 @@
-var e=new URL(`firstSnow_free.liv-BYYt7eFa.ogg`,import.meta.url).href;export{e as default};

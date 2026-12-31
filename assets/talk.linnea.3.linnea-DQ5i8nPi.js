@@ -1,0 +1,1 @@
+var e=new URL(`talk.linnea.3.linnea-BdqPNsaD.ogg`,import.meta.url).href;export{e as default};

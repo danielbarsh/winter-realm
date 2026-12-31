@@ -1,0 +1,1 @@
+var e=new URL(`chat.lamps.2.leif-BL1mv4II.ogg`,import.meta.url).href;export{e as default};

@@ -1,1 +1,0 @@
-var e=new URL(`lastWatch_stood.hakon-CsRe3dnl.ogg`,import.meta.url).href;export{e as default};

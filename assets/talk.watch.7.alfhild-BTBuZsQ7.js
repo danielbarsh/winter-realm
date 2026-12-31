@@ -1,1 +1,0 @@
-var e=new URL(`talk.watch.7.alfhild-B-p_WusH.ogg`,import.meta.url).href;export{e as default};

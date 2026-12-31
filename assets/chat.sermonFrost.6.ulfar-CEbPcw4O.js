@@ -1,0 +1,1 @@
+var e=new URL(`chat.sermonFrost.6.ulfar-CJZ4ry_1.ogg`,import.meta.url).href;export{e as default};

@@ -1,0 +1,1 @@
+var e=new URL(`iceNames_yrsa.finn-CX3QhnhQ.ogg`,import.meta.url).href;export{e as default};

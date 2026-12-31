@@ -1,1 +1,0 @@
-var e=new URL(`quietHives_look.hilda-DkMyduAC.ogg`,import.meta.url).href;export{e as default};

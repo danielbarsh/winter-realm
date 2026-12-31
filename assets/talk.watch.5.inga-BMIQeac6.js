@@ -1,0 +1,1 @@
+var e=new URL(`talk.watch.5.inga-CAmWSkop.ogg`,import.meta.url).href;export{e as default};

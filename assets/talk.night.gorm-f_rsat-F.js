@@ -1,0 +1,1 @@
+var e=new URL(`talk.night.gorm-CIdt-16_.ogg`,import.meta.url).href;export{e as default};

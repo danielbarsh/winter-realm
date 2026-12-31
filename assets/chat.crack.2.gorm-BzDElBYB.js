@@ -1,0 +1,1 @@
+var e=new URL(`chat.crack.2.gorm-Xj3--BQC.ogg`,import.meta.url).href;export{e as default};

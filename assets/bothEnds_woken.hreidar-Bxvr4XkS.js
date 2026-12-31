@@ -1,0 +1,1 @@
+var e=new URL(`bothEnds_woken.hreidar-DWYMOH6q.ogg`,import.meta.url).href;export{e as default};

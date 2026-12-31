@@ -1,0 +1,1 @@
+var e=new URL(`chat.emptyNets.3.borghild-XGQAkNOk.ogg`,import.meta.url).href;export{e as default};

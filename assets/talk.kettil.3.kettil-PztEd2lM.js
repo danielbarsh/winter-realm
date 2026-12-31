@@ -1,0 +1,1 @@
+var e=new URL(`talk.kettil.3.kettil-B0r921CB.ogg`,import.meta.url).href;export{e as default};

@@ -1,0 +1,1 @@
+var e=new URL(`talk.thyra.1.thyra-CCWy0gs7.ogg`,import.meta.url).href;export{e as default};

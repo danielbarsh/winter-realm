@@ -1,1 +1,0 @@
-var e=new URL(`talk.brew.hakon-CEmKB7v6.ogg`,import.meta.url).href;export{e as default};

@@ -1,0 +1,1 @@
+var e=new URL(`chat.hare.3.ask-BXPglLQ5.ogg`,import.meta.url).href;export{e as default};

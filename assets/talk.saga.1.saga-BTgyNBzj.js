@@ -1,0 +1,1 @@
+var e=new URL(`talk.saga.1.saga-CNVM-VKH.ogg`,import.meta.url).href;export{e as default};

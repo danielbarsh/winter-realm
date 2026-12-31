@@ -1,0 +1,1 @@
+var e=new URL(`talk.embla.1.embla-CFvYMD7V.ogg`,import.meta.url).href;export{e as default};

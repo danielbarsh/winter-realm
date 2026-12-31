@@ -1,0 +1,1 @@
+var e=new URL(`chat.heavy.2.harald-CMLQsYVy.ogg`,import.meta.url).href;export{e as default};

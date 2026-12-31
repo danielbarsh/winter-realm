@@ -1,0 +1,1 @@
+var e=new URL(`quietHives_tell.hilda-DYqaGf2a.ogg`,import.meta.url).href;export{e as default};
