@@ -1,0 +1,1 @@
+var e=new URL(`talk.gudrid.1.gudrid-C_vQ5wMr.ogg`,import.meta.url).href;export{e as default};

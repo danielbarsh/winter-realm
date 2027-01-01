@@ -1,0 +1,1 @@
+var e=new URL(`chat.spoonKnife.4.vesqar-CWSxrw4r.ogg`,import.meta.url).href;export{e as default};

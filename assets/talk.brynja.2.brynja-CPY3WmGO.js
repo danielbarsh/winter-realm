@@ -1,0 +1,1 @@
+var e=new URL(`talk.brynja.2.brynja-B-0v7g7d.ogg`,import.meta.url).href;export{e as default};

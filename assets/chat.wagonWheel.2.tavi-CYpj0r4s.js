@@ -1,0 +1,1 @@
+var e=new URL(`chat.wagonWheel.2.tavi-AqsiOodE.ogg`,import.meta.url).href;export{e as default};

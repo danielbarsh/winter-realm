@@ -1,0 +1,1 @@
+var e=new URL(`chat.overTheLine.2.umbriel-BEU-us3e.ogg`,import.meta.url).href;export{e as default};

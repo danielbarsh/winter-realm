@@ -1,0 +1,1 @@
+var e=new URL(`talk.svart.1.svart-D2S--xMJ.ogg`,import.meta.url).href;export{e as default};

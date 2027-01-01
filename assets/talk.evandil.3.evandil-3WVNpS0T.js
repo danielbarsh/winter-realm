@@ -1,0 +1,1 @@
+var e=new URL(`talk.evandil.3.evandil-Dsm-Rf3y.ogg`,import.meta.url).href;export{e as default};

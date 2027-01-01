@@ -1,0 +1,1 @@
+var e=new URL(`talk.eldgrim.1.eldgrim-Rt_IlmF8.ogg`,import.meta.url).href;export{e as default};

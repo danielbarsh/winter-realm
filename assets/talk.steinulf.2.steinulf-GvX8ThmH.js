@@ -1,0 +1,1 @@
+var e=new URL(`talk.steinulf.2.steinulf-BPCGDRt-.ogg`,import.meta.url).href;export{e as default};

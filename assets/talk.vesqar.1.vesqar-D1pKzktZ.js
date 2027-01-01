@@ -1,0 +1,1 @@
+var e=new URL(`talk.vesqar.1.vesqar-DhNGK9dJ.ogg`,import.meta.url).href;export{e as default};

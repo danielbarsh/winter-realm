@@ -1,0 +1,1 @@
+var e=new URL(`talk.watch.20.drengr-CVGDbbrS.ogg`,import.meta.url).href;export{e as default};

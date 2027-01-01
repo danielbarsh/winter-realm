@@ -1,0 +1,1 @@
+var e=new URL(`talk.tosti.2.tosti-BpmNqEwf.ogg`,import.meta.url).href;export{e as default};

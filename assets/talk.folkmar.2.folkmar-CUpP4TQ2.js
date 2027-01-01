@@ -1,0 +1,1 @@
+var e=new URL(`talk.folkmar.2.folkmar-V9FUfrkr.ogg`,import.meta.url).href;export{e as default};

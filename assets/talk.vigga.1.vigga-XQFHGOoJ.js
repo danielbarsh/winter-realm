@@ -1,0 +1,1 @@
+var e=new URL(`talk.vigga.1.vigga-CTcJYG_u.ogg`,import.meta.url).href;export{e as default};

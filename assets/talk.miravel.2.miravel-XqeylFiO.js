@@ -1,0 +1,1 @@
+var e=new URL(`talk.miravel.2.miravel-nGQVSy80.ogg`,import.meta.url).href;export{e as default};

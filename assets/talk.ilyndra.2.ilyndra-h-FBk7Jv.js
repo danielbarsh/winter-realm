@@ -1,0 +1,1 @@
+var e=new URL(`talk.ilyndra.2.ilyndra-DexH8zDn.ogg`,import.meta.url).href;export{e as default};

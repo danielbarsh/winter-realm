@@ -1,0 +1,1 @@
+var e=new URL(`talk.ubbe.2.ubbe-CZtLY_pN.ogg`,import.meta.url).href;export{e as default};

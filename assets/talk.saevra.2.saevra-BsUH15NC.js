@@ -1,0 +1,1 @@
+var e=new URL(`talk.saevra.2.saevra-DTM4nEMY.ogg`,import.meta.url).href;export{e as default};

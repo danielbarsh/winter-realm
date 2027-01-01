@@ -1,0 +1,1 @@
+var e=new URL(`talk.evandil.2.evandil-miwnQTIA.ogg`,import.meta.url).href;export{e as default};

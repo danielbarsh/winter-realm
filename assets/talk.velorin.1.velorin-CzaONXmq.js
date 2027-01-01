@@ -1,0 +1,1 @@
+var e=new URL(`talk.velorin.1.velorin-DdUt1zag.ogg`,import.meta.url).href;export{e as default};

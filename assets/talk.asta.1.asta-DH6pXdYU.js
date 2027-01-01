@@ -1,0 +1,1 @@
+var e=new URL(`talk.asta.1.asta-Bg0CE61R.ogg`,import.meta.url).href;export{e as default};

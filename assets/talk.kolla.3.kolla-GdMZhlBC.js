@@ -1,0 +1,1 @@
+var e=new URL(`talk.kolla.3.kolla-DjdruIMu.ogg`,import.meta.url).href;export{e as default};

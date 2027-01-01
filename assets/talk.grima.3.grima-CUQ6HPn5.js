@@ -1,0 +1,1 @@
+var e=new URL(`talk.grima.3.grima-BLW1C21c.ogg`,import.meta.url).href;export{e as default};

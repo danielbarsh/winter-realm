@@ -1,0 +1,1 @@
+var e=new URL(`talk.hemming.1.hemming-iy2tWQZL.ogg`,import.meta.url).href;export{e as default};

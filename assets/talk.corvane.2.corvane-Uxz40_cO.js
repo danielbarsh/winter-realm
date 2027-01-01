@@ -1,0 +1,1 @@
+var e=new URL(`talk.corvane.2.corvane-CfTE23S-.ogg`,import.meta.url).href;export{e as default};

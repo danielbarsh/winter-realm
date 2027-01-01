@@ -1,0 +1,1 @@
+var e=new URL(`talk.ilume.3.ilume-CpEpSFli.ogg`,import.meta.url).href;export{e as default};

@@ -1,0 +1,1 @@
+var e=new URL(`chat.cryBread.1.tilda-C4PEGz44.ogg`,import.meta.url).href;export{e as default};

@@ -1,0 +1,1 @@
+var e=new URL(`talk.sigtrygg.1.sigtrygg-BYLiCe-r.ogg`,import.meta.url).href;export{e as default};

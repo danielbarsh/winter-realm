@@ -1,0 +1,1 @@
+var e=new URL(`talk.maelis.1.maelis-RfED6hbS.ogg`,import.meta.url).href;export{e as default};

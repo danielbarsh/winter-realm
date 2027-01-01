@@ -1,0 +1,1 @@
+var e=new URL(`talk.marta.2.marta-DxJp8_Uo.ogg`,import.meta.url).href;export{e as default};

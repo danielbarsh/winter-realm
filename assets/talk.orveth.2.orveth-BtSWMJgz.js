@@ -1,0 +1,1 @@
+var e=new URL(`talk.orveth.2.orveth-DQinjLGI.ogg`,import.meta.url).href;export{e as default};

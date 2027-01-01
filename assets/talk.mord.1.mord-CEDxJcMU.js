@@ -1,0 +1,1 @@
+var e=new URL(`talk.mord.1.mord-DfMQ5whF.ogg`,import.meta.url).href;export{e as default};

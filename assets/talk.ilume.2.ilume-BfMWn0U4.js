@@ -1,0 +1,1 @@
+var e=new URL(`talk.ilume.2.ilume-CMoQttfO.ogg`,import.meta.url).href;export{e as default};

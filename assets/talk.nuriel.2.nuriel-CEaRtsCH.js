@@ -1,0 +1,1 @@
+var e=new URL(`talk.nuriel.2.nuriel-C3LY-nTS.ogg`,import.meta.url).href;export{e as default};

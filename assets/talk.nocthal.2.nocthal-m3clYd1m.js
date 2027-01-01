@@ -1,0 +1,1 @@
+var e=new URL(`talk.nocthal.2.nocthal-rbwO-GVi.ogg`,import.meta.url).href;export{e as default};

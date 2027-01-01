@@ -1,0 +1,1 @@
+var e=new URL(`talk.aurenye.1.aurenye-Ctm1_r4i.ogg`,import.meta.url).href;export{e as default};

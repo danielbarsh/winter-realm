@@ -1,0 +1,1 @@
+var e=new URL(`chat.wellWater.2.siv-CDIJBKwP.ogg`,import.meta.url).href;export{e as default};

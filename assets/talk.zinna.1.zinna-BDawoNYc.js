@@ -1,0 +1,1 @@
+var e=new URL(`talk.zinna.1.zinna-zdy1_tXv.ogg`,import.meta.url).href;export{e as default};

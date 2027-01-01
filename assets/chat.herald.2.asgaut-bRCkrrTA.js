@@ -1,0 +1,1 @@
+var e=new URL(`chat.herald.2.asgaut-DUiydmnb.ogg`,import.meta.url).href;export{e as default};

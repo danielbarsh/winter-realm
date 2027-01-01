@@ -1,0 +1,1 @@
+var e=new URL(`talk.sethrin.2.sethrin-HPt5XZpQ.ogg`,import.meta.url).href;export{e as default};
