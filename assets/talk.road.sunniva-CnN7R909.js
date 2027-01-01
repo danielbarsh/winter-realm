@@ -1,1 +1,0 @@
-var e=new URL(`talk.road.sunniva-CH3LiSc0.ogg`,import.meta.url).href;export{e as default};

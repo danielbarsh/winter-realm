@@ -1,1 +1,0 @@
-var e=new URL(`talk.hildrun.3.hildrun-DltVfyVB.ogg`,import.meta.url).href;export{e as default};

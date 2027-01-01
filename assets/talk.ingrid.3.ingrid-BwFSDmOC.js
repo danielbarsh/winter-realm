@@ -1,1 +1,0 @@
-var e=new URL(`talk.ingrid.3.ingrid-Czoy9o4q.ogg`,import.meta.url).href;export{e as default};

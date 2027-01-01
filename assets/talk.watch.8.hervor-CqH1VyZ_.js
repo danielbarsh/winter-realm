@@ -1,1 +1,0 @@
-var e=new URL(`talk.watch.8.hervor-DyW7CaLO.ogg`,import.meta.url).href;export{e as default};

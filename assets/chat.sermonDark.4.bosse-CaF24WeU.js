@@ -1,1 +1,0 @@
-var e=new URL(`chat.sermonDark.4.bosse-CTXQeWUn.ogg`,import.meta.url).href;export{e as default};

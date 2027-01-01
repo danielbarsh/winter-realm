@@ -1,1 +1,0 @@
-var e=new URL(`talk.dalla.2.dalla-E2gOcGHY.ogg`,import.meta.url).href;export{e as default};

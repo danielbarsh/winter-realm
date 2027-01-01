@@ -1,1 +1,0 @@
-var e=new URL(`talk.road.oddvar-DENmpF72.ogg`,import.meta.url).href;export{e as default};

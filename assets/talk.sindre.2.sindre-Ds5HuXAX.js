@@ -1,1 +1,0 @@
-var e=new URL(`talk.sindre.2.sindre-1E5X4jV_.ogg`,import.meta.url).href;export{e as default};

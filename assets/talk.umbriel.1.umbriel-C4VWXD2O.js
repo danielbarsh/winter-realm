@@ -1,1 +1,0 @@
-var e=new URL(`talk.umbriel.1.umbriel-CERpMED3.ogg`,import.meta.url).href;export{e as default};

@@ -1,1 +1,0 @@
-var e=new URL(`kingsRed_hands.kettil-BrNmIOBJ.ogg`,import.meta.url).href;export{e as default};

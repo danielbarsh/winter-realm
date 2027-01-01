@@ -1,1 +1,0 @@
-var e=new URL(`talk.leiknir.3.leiknir-BTc7mYr2.ogg`,import.meta.url).href;export{e as default};

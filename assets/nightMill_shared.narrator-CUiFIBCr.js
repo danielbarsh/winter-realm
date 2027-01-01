@@ -1,1 +1,0 @@
-var e=new URL(`nightMill_shared.narrator-BGCDGDLT.ogg`,import.meta.url).href;export{e as default};

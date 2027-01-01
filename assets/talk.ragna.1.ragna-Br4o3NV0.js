@@ -1,1 +1,0 @@
-var e=new URL(`talk.ragna.1.ragna-qi-CRF_M.ogg`,import.meta.url).href;export{e as default};

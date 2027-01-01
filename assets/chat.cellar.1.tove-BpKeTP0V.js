@@ -1,1 +1,0 @@
-var e=new URL(`chat.cellar.1.tove-Cr9Dq9C3.ogg`,import.meta.url).href;export{e as default};

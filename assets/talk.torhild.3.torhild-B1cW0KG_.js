@@ -1,1 +1,0 @@
-var e=new URL(`talk.torhild.3.torhild-DZY-nD3Z.ogg`,import.meta.url).href;export{e as default};

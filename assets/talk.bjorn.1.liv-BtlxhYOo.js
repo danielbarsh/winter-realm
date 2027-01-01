@@ -1,1 +1,0 @@
-var e=new URL(`talk.bjorn.1.liv-CoXt-zGj.ogg`,import.meta.url).href;export{e as default};

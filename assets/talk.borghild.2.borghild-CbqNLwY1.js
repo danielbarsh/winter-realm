@@ -1,1 +1,0 @@
-var e=new URL(`talk.borghild.2.borghild-BM4ipm46.ogg`,import.meta.url).href;export{e as default};

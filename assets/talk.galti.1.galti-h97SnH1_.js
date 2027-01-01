@@ -1,1 +1,0 @@
-var e=new URL(`talk.galti.1.galti-B7FCWvz3.ogg`,import.meta.url).href;export{e as default};

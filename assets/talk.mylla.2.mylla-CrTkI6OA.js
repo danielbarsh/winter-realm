@@ -1,1 +1,0 @@
-var e=new URL(`talk.mylla.2.mylla-Bf29oCPT.ogg`,import.meta.url).href;export{e as default};

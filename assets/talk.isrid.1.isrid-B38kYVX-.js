@@ -1,1 +1,0 @@
-var e=new URL(`talk.isrid.1.isrid-8XZSONsT.ogg`,import.meta.url).href;export{e as default};

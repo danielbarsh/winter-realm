@@ -1,1 +1,0 @@
-var e=new URL(`warmHands_channel.eira-usdgH32w.ogg`,import.meta.url).href;export{e as default};

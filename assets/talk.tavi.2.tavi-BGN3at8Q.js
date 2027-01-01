@@ -1,1 +1,0 @@
-var e=new URL(`talk.tavi.2.tavi-BoWnTtdm.ogg`,import.meta.url).href;export{e as default};

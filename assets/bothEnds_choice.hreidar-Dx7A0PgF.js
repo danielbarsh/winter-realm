@@ -1,1 +1,0 @@
-var e=new URL(`bothEnds_choice.hreidar-21GVvHfY.ogg`,import.meta.url).href;export{e as default};

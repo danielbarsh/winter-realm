@@ -1,1 +1,0 @@
-var e=new URL(`chat.cryRag.3.tosti-Zx5yQoEp.ogg`,import.meta.url).href;export{e as default};

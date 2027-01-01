@@ -1,1 +1,0 @@
-var e=new URL(`talk.eyvind.2.eyvind-C_sM4f-b.ogg`,import.meta.url).href;export{e as default};

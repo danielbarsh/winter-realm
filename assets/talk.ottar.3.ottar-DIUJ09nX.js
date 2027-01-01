@@ -1,1 +1,0 @@
-var e=new URL(`talk.ottar.3.ottar-MW_ElGcH.ogg`,import.meta.url).href;export{e as default};

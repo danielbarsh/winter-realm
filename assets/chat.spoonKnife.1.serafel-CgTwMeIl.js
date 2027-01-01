@@ -1,1 +1,0 @@
-var e=new URL(`chat.spoonKnife.1.serafel-BRj7v08x.ogg`,import.meta.url).href;export{e as default};

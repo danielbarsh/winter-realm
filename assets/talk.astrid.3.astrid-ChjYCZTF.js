@@ -1,1 +1,0 @@
-var e=new URL(`talk.astrid.3.astrid-D5l3mZjM.ogg`,import.meta.url).href;export{e as default};

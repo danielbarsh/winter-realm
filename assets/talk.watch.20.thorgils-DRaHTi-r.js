@@ -1,1 +1,0 @@
-var e=new URL(`talk.watch.20.thorgils-D1tmAP_h.ogg`,import.meta.url).href;export{e as default};

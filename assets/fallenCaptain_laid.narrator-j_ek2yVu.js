@@ -1,1 +1,0 @@
-var e=new URL(`fallenCaptain_laid.narrator-CharjLI2.ogg`,import.meta.url).href;export{e as default};

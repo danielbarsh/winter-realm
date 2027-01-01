@@ -1,1 +1,0 @@
-var e=new URL(`chat.cabbage.2.tilda-Bmk8zCeO.ogg`,import.meta.url).href;export{e as default};

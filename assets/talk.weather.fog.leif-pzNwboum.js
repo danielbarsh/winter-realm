@@ -1,1 +1,0 @@
-var e=new URL(`talk.weather.fog.leif-DiCn_Mmf.ogg`,import.meta.url).href;export{e as default};

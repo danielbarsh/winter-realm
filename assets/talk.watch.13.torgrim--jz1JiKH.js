@@ -1,1 +1,0 @@
-var e=new URL(`talk.watch.13.torgrim-CgJ62aCt.ogg`,import.meta.url).href;export{e as default};

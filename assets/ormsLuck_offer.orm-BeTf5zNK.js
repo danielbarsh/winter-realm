@@ -1,1 +1,0 @@
-var e=new URL(`ormsLuck_offer.orm-CKPrThFp.ogg`,import.meta.url).href;export{e as default};

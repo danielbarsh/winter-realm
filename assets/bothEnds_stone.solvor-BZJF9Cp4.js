@@ -1,1 +1,0 @@
-var e=new URL(`bothEnds_stone.solvor-BTKH3yCf.ogg`,import.meta.url).href;export{e as default};

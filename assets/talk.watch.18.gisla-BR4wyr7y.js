@@ -1,1 +1,0 @@
-var e=new URL(`talk.watch.18.gisla-CV3CLTi_.ogg`,import.meta.url).href;export{e as default};

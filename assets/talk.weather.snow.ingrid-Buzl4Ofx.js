@@ -1,1 +1,0 @@
-var e=new URL(`talk.weather.snow.ingrid-DhbnPUMo.ogg`,import.meta.url).href;export{e as default};

@@ -1,1 +1,0 @@
-var e=new URL(`talk.brusi.2.brusi-CWs-eiHK.ogg`,import.meta.url).href;export{e as default};

@@ -1,1 +1,0 @@
-var e=new URL(`talk.night.leif-CMgR-ulk.ogg`,import.meta.url).href;export{e as default};

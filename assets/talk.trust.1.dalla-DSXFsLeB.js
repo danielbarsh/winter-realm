@@ -1,1 +1,0 @@
-var e=new URL(`talk.trust.1.dalla-Bt12N-n6.ogg`,import.meta.url).href;export{e as default};

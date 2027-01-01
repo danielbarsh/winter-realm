@@ -1,1 +1,0 @@
-var e=new URL(`talk.kolla.2.kolla-BC_doLrG.ogg`,import.meta.url).href;export{e as default};

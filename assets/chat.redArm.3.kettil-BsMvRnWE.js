@@ -1,1 +1,0 @@
-var e=new URL(`chat.redArm.3.kettil-aFZuU7ap.ogg`,import.meta.url).href;export{e as default};

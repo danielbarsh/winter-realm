@@ -1,1 +1,0 @@
-var e=new URL(`talk.hogni.2.hogni-C0j_jFAp.ogg`,import.meta.url).href;export{e as default};

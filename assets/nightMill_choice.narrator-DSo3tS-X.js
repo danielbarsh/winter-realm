@@ -1,1 +1,0 @@
-var e=new URL(`nightMill_choice.narrator-CiJ1H96z.ogg`,import.meta.url).href;export{e as default};

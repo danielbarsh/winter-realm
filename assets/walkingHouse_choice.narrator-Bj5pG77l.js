@@ -1,1 +1,0 @@
-var e=new URL(`walkingHouse_choice.narrator-BxFUmqLM.ogg`,import.meta.url).href;export{e as default};

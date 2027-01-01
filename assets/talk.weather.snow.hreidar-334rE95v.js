@@ -1,1 +1,0 @@
-var e=new URL(`talk.weather.snow.hreidar-BbtPryv7.ogg`,import.meta.url).href;export{e as default};

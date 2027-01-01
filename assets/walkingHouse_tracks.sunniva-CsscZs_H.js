@@ -1,1 +1,0 @@
-var e=new URL(`walkingHouse_tracks.sunniva-yY3RKHHO.ogg`,import.meta.url).href;export{e as default};

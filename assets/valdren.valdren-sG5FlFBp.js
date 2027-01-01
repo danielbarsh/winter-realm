@@ -1,1 +1,0 @@
-var e=new URL(`valdren.valdren-thmE-7SY.ogg`,import.meta.url).href;export{e as default};

@@ -1,1 +1,0 @@
-var e=new URL(`talk.tharion.2.tharion-CO2xtZCo.ogg`,import.meta.url).href;export{e as default};

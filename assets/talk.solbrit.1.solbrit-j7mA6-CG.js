@@ -1,1 +1,0 @@
-var e=new URL(`talk.solbrit.1.solbrit-DyQ-nz9X.ogg`,import.meta.url).href;export{e as default};

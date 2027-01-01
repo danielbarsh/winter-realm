@@ -1,1 +1,0 @@
-var e=new URL(`bothEnds_woken.solvor-DSpkbQJY.ogg`,import.meta.url).href;export{e as default};

@@ -1,1 +1,0 @@
-var e=new URL(`chat.throneDebt.1.folkmar-BP3oGJE3.ogg`,import.meta.url).href;export{e as default};

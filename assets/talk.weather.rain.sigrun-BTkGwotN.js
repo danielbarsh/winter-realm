@@ -1,1 +1,0 @@
-var e=new URL(`talk.weather.rain.sigrun-CKsd2sCt.ogg`,import.meta.url).href;export{e as default};

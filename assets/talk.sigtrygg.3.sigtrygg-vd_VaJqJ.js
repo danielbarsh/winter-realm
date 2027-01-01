@@ -1,1 +1,0 @@
-var e=new URL(`talk.sigtrygg.3.sigtrygg-DKG4x_qT.ogg`,import.meta.url).href;export{e as default};

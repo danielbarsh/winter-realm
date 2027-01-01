@@ -1,1 +1,0 @@
-var e=new URL(`bothEnds_kept.solvor-By4ZGKtO.ogg`,import.meta.url).href;export{e as default};

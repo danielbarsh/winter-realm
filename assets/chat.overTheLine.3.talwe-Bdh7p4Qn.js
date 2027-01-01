@@ -1,1 +1,0 @@
-var e=new URL(`chat.overTheLine.3.talwe-BMxeplU3.ogg`,import.meta.url).href;export{e as default};

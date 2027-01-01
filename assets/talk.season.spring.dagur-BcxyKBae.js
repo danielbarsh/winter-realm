@@ -1,1 +1,0 @@
-var e=new URL(`talk.season.spring.dagur-DF96BYdB.ogg`,import.meta.url).href;export{e as default};

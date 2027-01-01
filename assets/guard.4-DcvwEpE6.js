@@ -1,1 +1,0 @@
-var e=new URL(`guard.4-ihIP--r2.ogg`,import.meta.url).href;export{e as default};

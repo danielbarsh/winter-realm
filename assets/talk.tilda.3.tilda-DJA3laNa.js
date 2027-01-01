@@ -1,1 +1,0 @@
-var e=new URL(`talk.tilda.3.tilda-DEoOA-d3.ogg`,import.meta.url).href;export{e as default};

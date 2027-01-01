@@ -1,1 +1,0 @@
-var e=new URL(`talk.thessaly.2.thessaly-DqrxeIoL.ogg`,import.meta.url).href;export{e as default};

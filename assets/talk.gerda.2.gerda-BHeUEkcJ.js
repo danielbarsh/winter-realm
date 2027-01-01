@@ -1,1 +1,0 @@
-var e=new URL(`talk.gerda.2.gerda-DOQEsYv2.ogg`,import.meta.url).href;export{e as default};

@@ -1,1 +1,0 @@
-var e=new URL(`bothEnds_woken.narrator-D3Kw4n01.ogg`,import.meta.url).href;export{e as default};

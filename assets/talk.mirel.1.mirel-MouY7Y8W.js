@@ -1,1 +1,0 @@
-var e=new URL(`talk.mirel.1.mirel-B171hTyK.ogg`,import.meta.url).href;export{e as default};

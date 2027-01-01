@@ -1,1 +1,0 @@
-var e=new URL(`talk.gloda.2.gloda-Do_p7idp.ogg`,import.meta.url).href;export{e as default};

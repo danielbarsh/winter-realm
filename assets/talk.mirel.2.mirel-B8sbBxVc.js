@@ -1,1 +1,0 @@
-var e=new URL(`talk.mirel.2.mirel-BrlDrCM_.ogg`,import.meta.url).href;export{e as default};

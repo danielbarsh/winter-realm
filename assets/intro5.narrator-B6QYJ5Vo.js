@@ -1,1 +1,0 @@
-var e=new URL(`intro5.narrator-DlHmdghU.ogg`,import.meta.url).href;export{e as default};

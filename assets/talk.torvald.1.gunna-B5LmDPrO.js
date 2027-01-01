@@ -1,1 +1,0 @@
-var e=new URL(`talk.torvald.1.gunna-DQRffDNx.ogg`,import.meta.url).href;export{e as default};

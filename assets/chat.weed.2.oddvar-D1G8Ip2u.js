@@ -1,1 +1,0 @@
-var e=new URL(`chat.weed.2.oddvar-Bn8ZBRH5.ogg`,import.meta.url).href;export{e as default};

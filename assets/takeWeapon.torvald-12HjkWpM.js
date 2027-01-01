@@ -1,1 +1,0 @@
-var e=new URL(`takeWeapon.torvald-DB40K7tx.ogg`,import.meta.url).href;export{e as default};

@@ -1,1 +1,0 @@
-var e=new URL(`chat.weed.3.dalla-DYswEr7Q.ogg`,import.meta.url).href;export{e as default};

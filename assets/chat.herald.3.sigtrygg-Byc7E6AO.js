@@ -1,1 +1,0 @@
-var e=new URL(`chat.herald.3.sigtrygg-Bnp9q5C5.ogg`,import.meta.url).href;export{e as default};

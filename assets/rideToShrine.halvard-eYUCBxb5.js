@@ -1,1 +1,0 @@
-var e=new URL(`rideToShrine.halvard-DNbsoaVu.ogg`,import.meta.url).href;export{e as default};

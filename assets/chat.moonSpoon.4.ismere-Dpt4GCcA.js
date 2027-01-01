@@ -1,1 +1,0 @@
-var e=new URL(`chat.moonSpoon.4.ismere-BbEyAUJz.ogg`,import.meta.url).href;export{e as default};

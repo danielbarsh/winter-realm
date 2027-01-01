@@ -1,1 +1,0 @@
-var e=new URL(`talk.halvard.2.vidar-DxBFLNxB.ogg`,import.meta.url).href;export{e as default};

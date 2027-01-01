@@ -1,1 +1,0 @@
-var e=new URL(`huntersHorn_take.bjorn-OdSolmiA.ogg`,import.meta.url).href;export{e as default};

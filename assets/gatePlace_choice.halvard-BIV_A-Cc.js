@@ -1,1 +1,0 @@
-var e=new URL(`gatePlace_choice.halvard-CCdoDL6G.ogg`,import.meta.url).href;export{e as default};

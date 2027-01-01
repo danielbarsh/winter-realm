@@ -1,1 +1,0 @@
-var e=new URL(`firstSnow_choice.liv-BS224MU0.ogg`,import.meta.url).href;export{e as default};

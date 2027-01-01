@@ -1,1 +1,0 @@
-var e=new URL(`chat.wellWater.4.siv-09nAMuuS.ogg`,import.meta.url).href;export{e as default};

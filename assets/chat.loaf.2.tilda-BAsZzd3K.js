@@ -1,1 +1,0 @@
-var e=new URL(`chat.loaf.2.tilda-CQ7cF3yi.ogg`,import.meta.url).href;export{e as default};

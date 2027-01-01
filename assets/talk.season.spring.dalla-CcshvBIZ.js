@@ -1,1 +1,0 @@
-var e=new URL(`talk.season.spring.dalla-vnC_Nvap.ogg`,import.meta.url).href;export{e as default};

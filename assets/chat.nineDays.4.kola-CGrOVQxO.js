@@ -1,1 +1,0 @@
-var e=new URL(`chat.nineDays.4.kola-UED2L4L1.ogg`,import.meta.url).href;export{e as default};

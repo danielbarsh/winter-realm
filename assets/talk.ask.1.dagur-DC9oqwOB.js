@@ -1,1 +1,0 @@
-var e=new URL(`talk.ask.1.dagur-DiQaD_XG.ogg`,import.meta.url).href;export{e as default};

@@ -1,1 +1,0 @@
-var e=new URL(`chat.boots.3.astrid-IwPcqQtk.ogg`,import.meta.url).href;export{e as default};

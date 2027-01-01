@@ -1,1 +1,0 @@
-var e=new URL(`talk.sigrun.3.vigdis-Dy4btlAz.ogg`,import.meta.url).href;export{e as default};

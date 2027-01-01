@@ -1,1 +1,0 @@
-var e=new URL(`chat.lamps.1.gorm-DxCCXHCK.ogg`,import.meta.url).href;export{e as default};

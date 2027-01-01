@@ -1,1 +1,0 @@
-var e=new URL(`talk.steinvor.1.steinvor-DA041d1i.ogg`,import.meta.url).href;export{e as default};

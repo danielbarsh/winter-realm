@@ -1,1 +1,0 @@
-var e=new URL(`talk.trust.1.svanhild-DIAl15W1.ogg`,import.meta.url).href;export{e as default};

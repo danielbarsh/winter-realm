@@ -1,1 +1,0 @@
-var e=new URL(`nightMill_quiet.ragna-BP302IiD.ogg`,import.meta.url).href;export{e as default};

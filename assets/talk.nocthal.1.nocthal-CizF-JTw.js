@@ -1,1 +1,0 @@
-var e=new URL(`talk.nocthal.1.nocthal-DNJ-ULrl.ogg`,import.meta.url).href;export{e as default};

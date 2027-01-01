@@ -1,1 +1,0 @@
-var e=new URL(`birchRibbon_offer.solveig-BFbH5skM.ogg`,import.meta.url).href;export{e as default};

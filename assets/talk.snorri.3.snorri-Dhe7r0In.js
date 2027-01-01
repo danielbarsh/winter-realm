@@ -1,1 +1,0 @@
-var e=new URL(`talk.snorri.3.snorri-CiSV4w3e.ogg`,import.meta.url).href;export{e as default};

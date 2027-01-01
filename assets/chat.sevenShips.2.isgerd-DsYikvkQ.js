@@ -1,1 +1,0 @@
-var e=new URL(`chat.sevenShips.2.isgerd-Ddq0kyxA.ogg`,import.meta.url).href;export{e as default};

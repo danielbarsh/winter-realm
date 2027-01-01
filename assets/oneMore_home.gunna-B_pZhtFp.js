@@ -1,1 +1,0 @@
-var e=new URL(`oneMore_home.gunna-fnItXsk-.ogg`,import.meta.url).href;export{e as default};

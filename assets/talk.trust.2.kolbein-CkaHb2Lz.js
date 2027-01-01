@@ -1,1 +1,0 @@
-var e=new URL(`talk.trust.2.kolbein-BTstJS1X.ogg`,import.meta.url).href;export{e as default};

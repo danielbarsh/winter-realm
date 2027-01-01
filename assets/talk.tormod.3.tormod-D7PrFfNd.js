@@ -1,1 +1,0 @@
-var e=new URL(`talk.tormod.3.tormod-OVuWH-TN.ogg`,import.meta.url).href;export{e as default};

@@ -1,1 +1,0 @@
-var e=new URL(`fallenCaptain_go.torvald-DikRJ_nj.ogg`,import.meta.url).href;export{e as default};

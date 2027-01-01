@@ -1,1 +1,0 @@
-var e=new URL(`warmHands_pool.eira-CI2Jrg4J.ogg`,import.meta.url).href;export{e as default};

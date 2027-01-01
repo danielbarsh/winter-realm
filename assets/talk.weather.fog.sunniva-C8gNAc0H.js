@@ -1,1 +1,0 @@
-var e=new URL(`talk.weather.fog.sunniva-CKBRlO_a.ogg`,import.meta.url).href;export{e as default};

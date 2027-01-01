@@ -1,1 +1,0 @@
-var e=new URL(`chat.oldHour.3.myrrael-DEXppF1S.ogg`,import.meta.url).href;export{e as default};

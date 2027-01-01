@@ -1,1 +1,0 @@
-var e=new URL(`chat.hare.2.vigdis-CCL-UenD.ogg`,import.meta.url).href;export{e as default};

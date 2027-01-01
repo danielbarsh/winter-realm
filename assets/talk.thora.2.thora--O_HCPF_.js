@@ -1,1 +1,0 @@
-var e=new URL(`talk.thora.2.thora-BB2cayl7.ogg`,import.meta.url).href;export{e as default};

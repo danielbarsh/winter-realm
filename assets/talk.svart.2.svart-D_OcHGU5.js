@@ -1,1 +1,0 @@
-var e=new URL(`talk.svart.2.svart-CHiiotee.ogg`,import.meta.url).href;export{e as default};

@@ -1,1 +1,0 @@
-var e=new URL(`chat.heavy.4.harald-CqnPJjdu.ogg`,import.meta.url).href;export{e as default};

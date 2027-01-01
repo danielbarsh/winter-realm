@@ -1,1 +1,0 @@
-var e=new URL(`huntersHorn_tracks.bjorn-VHFkp3JV.ogg`,import.meta.url).href;export{e as default};

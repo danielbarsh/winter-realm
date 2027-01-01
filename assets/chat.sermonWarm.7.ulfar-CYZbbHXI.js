@@ -1,1 +1,0 @@
-var e=new URL(`chat.sermonWarm.7.ulfar-DxVAXYSc.ogg`,import.meta.url).href;export{e as default};

@@ -1,1 +1,0 @@
-var e=new URL(`woodForHearth.bjorn-P4qbPPGn.ogg`,import.meta.url).href;export{e as default};

@@ -1,1 +1,0 @@
-var e=new URL(`gatePlace_spared.halvard-BIcpELI4.ogg`,import.meta.url).href;export{e as default};

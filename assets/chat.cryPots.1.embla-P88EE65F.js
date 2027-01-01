@@ -1,1 +1,0 @@
-var e=new URL(`chat.cryPots.1.embla-tLm7KUdV.ogg`,import.meta.url).href;export{e as default};

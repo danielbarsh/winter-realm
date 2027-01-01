@@ -1,1 +1,0 @@
-var e=new URL(`talk.season.summer.arnkel-B3c-9J-w.ogg`,import.meta.url).href;export{e as default};

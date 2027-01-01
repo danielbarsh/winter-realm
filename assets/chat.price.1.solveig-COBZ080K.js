@@ -1,1 +1,0 @@
-var e=new URL(`chat.price.1.solveig-B4wYLErx.ogg`,import.meta.url).href;export{e as default};

@@ -1,1 +1,0 @@
-var e=new URL(`homeHearth.narrator-DYOxa-Wt.ogg`,import.meta.url).href;export{e as default};

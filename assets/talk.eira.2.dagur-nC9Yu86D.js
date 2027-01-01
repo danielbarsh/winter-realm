@@ -1,1 +1,0 @@
-var e=new URL(`talk.eira.2.dagur-CE904eOo.ogg`,import.meta.url).href;export{e as default};

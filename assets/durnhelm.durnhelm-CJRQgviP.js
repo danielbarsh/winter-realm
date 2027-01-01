@@ -1,1 +1,0 @@
-var e=new URL(`durnhelm.durnhelm-BiLB8hL1.ogg`,import.meta.url).href;export{e as default};

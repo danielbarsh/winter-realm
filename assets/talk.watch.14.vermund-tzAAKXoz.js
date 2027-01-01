@@ -1,1 +1,0 @@
-var e=new URL(`talk.watch.14.vermund-D566W--f.ogg`,import.meta.url).href;export{e as default};

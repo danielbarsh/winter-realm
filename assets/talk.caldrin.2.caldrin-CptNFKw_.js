@@ -1,1 +1,0 @@
-var e=new URL(`talk.caldrin.2.caldrin-CeEQ_ZVS.ogg`,import.meta.url).href;export{e as default};

@@ -1,1 +1,0 @@
-var e=new URL(`talk.hallbera.2.hallbera-BkpwC_wt.ogg`,import.meta.url).href;export{e as default};

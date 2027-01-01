@@ -1,1 +1,0 @@
-var e=new URL(`herbsForEira.eira-Bm0gQc2l.ogg`,import.meta.url).href;export{e as default};

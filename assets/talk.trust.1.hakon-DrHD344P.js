@@ -1,1 +1,0 @@
-var e=new URL(`talk.trust.1.hakon-DssCOM1p.ogg`,import.meta.url).href;export{e as default};

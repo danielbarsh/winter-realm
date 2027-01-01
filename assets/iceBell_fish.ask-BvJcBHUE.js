@@ -1,1 +1,0 @@
-var e=new URL(`iceBell_fish.ask-Brc6TD7O.ogg`,import.meta.url).href;export{e as default};

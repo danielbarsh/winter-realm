@@ -1,1 +1,0 @@
-var e=new URL(`talkElder.torvald-BldUO9Sl.ogg`,import.meta.url).href;export{e as default};

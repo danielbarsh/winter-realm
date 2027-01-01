@@ -1,1 +1,0 @@
-var e=new URL(`talk.trust.3.hallgrim-B8dQC-iT.ogg`,import.meta.url).href;export{e as default};

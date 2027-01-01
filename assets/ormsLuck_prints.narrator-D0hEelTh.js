@@ -1,1 +1,0 @@
-var e=new URL(`ormsLuck_prints.narrator-C1NI3HAi.ogg`,import.meta.url).href;export{e as default};

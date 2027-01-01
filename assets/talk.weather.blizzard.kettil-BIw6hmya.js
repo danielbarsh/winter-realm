@@ -1,1 +1,0 @@
-var e=new URL(`talk.weather.blizzard.kettil-XAvss9-R.ogg`,import.meta.url).href;export{e as default};

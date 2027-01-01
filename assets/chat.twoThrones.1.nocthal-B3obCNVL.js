@@ -1,1 +1,0 @@
-var e=new URL(`chat.twoThrones.1.nocthal-Dq97J2N0.ogg`,import.meta.url).href;export{e as default};

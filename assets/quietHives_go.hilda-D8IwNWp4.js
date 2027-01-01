@@ -1,1 +1,0 @@
-var e=new URL(`quietHives_go.hilda-DBGnRfCf.ogg`,import.meta.url).href;export{e as default};

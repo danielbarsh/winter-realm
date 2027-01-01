@@ -1,1 +1,0 @@
-var e=new URL(`chat.firewood.2.eira-Cb15nNQ8.ogg`,import.meta.url).href;export{e as default};

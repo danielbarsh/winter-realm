@@ -1,1 +1,0 @@
-var e=new URL(`talk.weather.rain.arnkel-BI-MauJm.ogg`,import.meta.url).href;export{e as default};

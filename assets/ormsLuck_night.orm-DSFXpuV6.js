@@ -1,1 +1,0 @@
-var e=new URL(`ormsLuck_night.orm-Cmn6kL2s.ogg`,import.meta.url).href;export{e as default};

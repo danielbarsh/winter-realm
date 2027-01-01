@@ -1,1 +1,0 @@
-var e=new URL(`chat.oldHour.4.ilume-5DSBMRYW.ogg`,import.meta.url).href;export{e as default};

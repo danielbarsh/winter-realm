@@ -1,1 +1,0 @@
-var e=new URL(`fallenCaptain_ring.narrator-B9Hvfa_w.ogg`,import.meta.url).href;export{e as default};
